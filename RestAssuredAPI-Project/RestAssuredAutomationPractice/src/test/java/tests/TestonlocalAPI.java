@@ -51,8 +51,8 @@ public class TestonlocalAPI {
 		
 		JSONObject request=new JSONObject();
 		
-		request.put("firstname", "balu");
-		request.put("lastname", "ae");
+		request.put("firstname", "kushal");
+		request.put("lastname", "kp");
 		request.put("subjectid", 1);
 		
 		baseURI = "http://localhost:3000";
@@ -73,8 +73,8 @@ public class TestonlocalAPI {
 		
 		JSONObject request=new JSONObject();
 		
-		request.put("firstname", "balu");
-		request.put("lastname", "ae");
+		request.put("firstname", "sujan");
+		request.put("lastname", "gs");
 		request.put("subjectid", 1);
 		
 		baseURI = "http://localhost:3000";
